@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Essence Vape Journal — Flutter Version
 
 Konversi dari Android Studio (Java) ke **Flutter (Dart)**
@@ -99,3 +100,6 @@ Bisa diganti di parameter `location` pada fungsi `searchVapeStores()`.
 | `Toast` | `SnackBar` |
 | `GridLayoutManager(2)` | `SliverGridDelegateWithFixedCrossAxisCount(2)` |
 | `R.drawable.xxx` | `assets/images/xxx.png` |
+=======
+# UAS-Praktikum-Mobile
+>>>>>>> 4f96bd60040cfe0dd45d6cbb0ada07098e5698a6
